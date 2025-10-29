@@ -1,0 +1,6 @@
+# ไม่เอาความลับขึ้น Git
+include/secrets.h
+
+# ของ PlatformIO
+.pio/
+.vscode/
